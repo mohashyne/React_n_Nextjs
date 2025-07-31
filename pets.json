@@ -1,0 +1,46 @@
+{
+  "pets": [
+    {
+      "id": 1,
+      "animal": "dog",
+      "name": "Max",
+      "breed": "Golden Retriever"
+    },
+    {
+      "id": 2,
+      "animal": "cat",
+      "name": "Luna",
+      "breed": "Siamese"
+    },
+    {
+      "id": 3,
+      "animal": "dog",
+      "name": "Bella",
+      "breed": "French Bulldog"
+    },
+    {
+      "id": 4,
+      "animal": "rabbit",
+      "name": "Oreo",
+      "breed": "Netherland Dwarf"
+    },
+    {
+      "id": 5,
+      "animal": "cat",
+      "name": "Leo",
+      "breed": "Maine Coon"
+    },
+    {
+      "id": 6,
+      "animal": "bird",
+      "name": "Milo",
+      "breed": "Cockatiel"
+    },
+    {
+      "id": 7,
+      "animal": "dog",
+      "name": "Rocky",
+      "breed": "German Shepherd"
+    }
+  ]
+}

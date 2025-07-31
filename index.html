@@ -11,32 +11,7 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="text/babel">
-    
-
-      function App() {
-        //  const time = new Date().toLocaleTimeString();
-        const [time, setTime] = React.useState(new Date().toLocaleTimeString())
-        const myText = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque atque earum libero ad quisquam. Cum ducimus magni voluptatem delectus modi vitae explicabo quam soluta quos, eius sequi? Corporis ullam illo adipisci saepe sit!"
-
-        React.useEffect(function() {
-            setInterval(function() {
-                setTime(new Date().toLocaleTimeString())        
-            }, 1000)
-        }, [])
-
-         return React.createElement(
-            "div", {},
-            React.createElement("header", null, `Hello React! The time is ${time}`),
-            React.createElement("main", null, `${myText} ${time}`)
-        )
-      }
-
-      
-      const root = ReactDOM.createRoot(document.getElementById("root"));
-      root.render(React.createElement(App));
-
-    </script>
+    <script src="App.js"></script>
     <!--
       Note: this page is a great way to try React but it's not suitable for production.
       It slowly compiles JSX with Babel in the browser and uses a large development build of React.
