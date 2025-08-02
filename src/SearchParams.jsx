@@ -1,0 +1,30 @@
+import React from "react";
+import { useState } from "react";
+
+const SearchParams = () => {
+  const [location, setLocation] = useState("");
+
+  //   same as
+  // const locationHook = useState("")
+  // const location = locationHook[0]
+  // const setLocation = locationHook[1]
+
+  return (
+    <div className="search-params">
+      <form action="">
+        <label htmlFor="location">
+          Location
+          <input
+            onChange={(e) => setLocation(e.target.value)}
+            id="location"
+            value={location}
+            placeholder="location"
+          />
+          <button>Submit</button>
+        </label>
+      </form>
+    </div>
+  );
+};
+
+export default SearchParams;
